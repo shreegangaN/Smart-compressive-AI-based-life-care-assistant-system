@@ -1,0 +1,38 @@
+openapi: 3.0.0
+info:
+  title: Smart Life Care API
+  version: 1.0.0
+servers:
+  - url: http://localhost:5000
+paths:
+  /ping:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/auth/register:
+    post:
+      summary: Register new user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RegisterIn'
+      responses:
+        '201':
+          description: Registered
+components:
+  schemas:
+    RegisterIn:
+      type: object
+      properties:
+        name:
+          type: string
+        phone:
+          type: string
+        password:
+          type: string
+        email:
+          type: string

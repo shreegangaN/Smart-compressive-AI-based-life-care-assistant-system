@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*.local
+
+# SQLite db & logs
+app/data/*.db
+logs/
+*.log
+
+# ML artifacts (keep/remove as you prefer)
+app/ml/models/*.pkl
+app/ml/label_index.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

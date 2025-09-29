@@ -1,0 +1,31 @@
+### Health Check
+GET http://127.0.0.1:5000/ping
+
+### Register
+POST http://127.0.0.1:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Sheetal",
+  "phone": "9999",
+  "password": "pass123"
+}
+
+### Login
+POST http://127.0.0.1:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "phone": "9999",
+  "password": "pass123"
+}
+
+### Analyze Symptom
+POST http://127.0.0.1:5000/api/symptom/analyze
+Content-Type: application/json
+
+{
+  "text": "fever and cough",
+  "language": "en",
+  "userId": 1
+}

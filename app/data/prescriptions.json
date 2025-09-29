@@ -1,0 +1,469 @@
+[
+  {
+    "disease": "Flu",
+    "symptoms": {
+      "en": ["fever", "body ache", "fatigue", "cough", "sore throat"],
+      "kn": ["ಜ್ವರ", "ದೇಹದ ನೋವು", "ದಣಿವು", "ಉಸಿರಾಟದ ತೊಂದರೆ", "ಕಂಠದ ನೋವು"]
+    },
+    "prescription": {
+      "en": ["Paracetamol 500mg - 5 days", "Antihistamine if severe"],
+      "kn": ["ಪ್ಯಾರಾಸಿಟಮಾಲ್ 500 ಮಿ.ಗ್ರಾಂ - 5 ದಿನಗಳು", "ತೀವ್ರವಾದರೆ ಆಂಟಿಹಿಸ್ಟಮಿನ್"]
+    },
+    "home_remedies": {
+      "en": ["Warm fluids", "Steam inhalation", "Rest"],
+      "kn": ["ಬೆಚ್ಚಗಿನ ದ್ರವಗಳು", "ಬಾಷ್ಪ ಉಸಿರಾಟ", "ವಿಶ್ರಾಂತಿ"]
+    }
+  },
+  {
+    "disease": " Common Cold",
+    "symptoms": {
+      "en": ["runny nose", "sneezing", "mild fever", "sore throat"],
+      "kn": ["ಮೂಗಿನ ಹರಿವು", "ಸೀನುವುದು", "ಸೌಮ್ಯ ಜ್ವರ", "ಕಂಠದ ನೋವು"]
+    },
+    "prescription": {
+      "en": ["Rest, hydration", "Paracetamol if fever"],
+      "kn": ["ವಿಶ್ರಾಂತಿ, ದ್ರವಪಾನ", "ಜ್ವರ ಇದ್ದರೆ ಪ್ಯಾರಾಸಿಟಮಾಲ್"]
+    },
+    "home_remedies": {
+      "en": ["Ginger tea", "Honey + warm water"],
+      "kn": ["ಶುಂಠಿ ಚಹಾ", "ಜೇನು + ಬೆಚ್ಚಗಿನ ನೀರು"]
+    }
+  },
+  {
+    "disease": "Vertigo",
+    "symptoms": {
+      "en": ["dizziness", "spinning sensation", "nausea"],
+      "kn": ["ತಲೆಸುತ್ತು", "ಸುತ್ತುವ ಅನುಭವ", "ವಾಂತಿ"]
+    },
+    "prescription": {
+      "en": ["Betahistine", "Meclizine"],
+      "kn": ["ಬೆಟಾಹಿಸ್ಟಿನ್", "ಮೆಕ್ಲಿಜಿನ್"]
+    },
+    "home_remedies": {
+      "en": ["Hydration", "Avoid sudden movements", "Ginger tea"],
+      "kn": ["ದ್ರವಪಾನ", "ಹಠಾತ್ ಚಲನೆಗಳನ್ನು ತಪ್ಪಿಸಿ", "ಶುಂಠಿ ಚಹಾ"]
+    }
+  },
+  {
+    "disease": "Diarrhea",
+    "symptoms": {
+      "en": ["loose stools", "abdominal cramps", "dehydration"],
+      "kn": ["ಅತಿಸಾರ", "ಹೊಟ್ಟೆನೋವು", "ದ್ರವ ನಷ್ಟ"]
+    },
+    "prescription": {
+      "en": ["ORS solution", "Loperamide if severe"],
+      "kn": ["ORS ದ್ರಾವಣ", "ತೀವ್ರವಾದರೆ ಲೋಪೆರಾಮೈಡ್"]
+    },
+    "home_remedies": {
+      "en": ["Banana", "Rice water", "Coconut water"],
+      "kn": ["ಬಾಳೆಹಣ್ಣು", "ಅಕ್ಕಿ ನೀರು", "ತೆಂಗಿನಕಾಯಿ ನೀರು"]
+    }
+  },
+  {
+    "disease": "Headache",
+    "symptoms": {
+      "en": ["pain in head", "pressure", "sensitivity to light"],
+      "kn": ["ತಲೆನೋವು", "ಒತ್ತಡ", "ಬೆಳಕಿಗೆ ಸಂವೇದನೆ"]
+    },
+    "prescription": {
+      "en": ["Paracetamol", "Ibuprofen"],
+      "kn": ["ಪ್ಯಾರಾಸಿಟಮಾಲ್", "ಐಬುಪ್ರೊಫೆನ್"]
+    },
+    "home_remedies": {
+      "en": ["Cold compress", "Hydration", "Rest in dark room"],
+      "kn": ["ತಂಪು ಹತ್ತಿ", "ದ್ರವಪಾನ", "ಕತ್ತಲೆಯ ಕೋಣೆಯಲ್ಲಿ ವಿಶ್ರಾಂತಿ"]
+    }
+  },
+  {
+    "disease": "Migraine",
+    "symptoms": {
+      "en": ["throbbing headache", "nausea", "light sensitivity"],
+      "kn": ["ತೀವ್ರ ತಲೆನೋವು", "ವಾಂತಿ", "ಬೆಳಕಿಗೆ ಅಸಹನೆ"]
+    },
+    "prescription": {
+      "en": ["Sumatriptan", "Pain relievers"],
+      "kn": ["ಸುಮಾಟ್ರಿಪ್ಟಾನ್", "ನೋವು ನಿವಾರಕಗಳು"]
+    },
+    "home_remedies": {
+      "en": ["Dark room rest", "Caffeine", "Cold compress"],
+      "kn": ["ಕತ್ತಲೆಯ ಕೋಣೆಯಲ್ಲಿ ವಿಶ್ರಾಂತಿ", "ಕ್ಯಾಫಿನ್", "ತಂಪು ಹತ್ತಿ"]
+    }
+  },
+  {
+    "disease": "Hypertension",
+    "symptoms": {
+      "en": ["high BP", "headache", "fatigue"],
+      "kn": ["ಹೆಚ್ಚಿದ ರಕ್ತದೊತ್ತಡ", "ತಲೆನೋವು", "ದಣಿವು"]
+    },
+    "prescription": {
+      "en": ["Amlodipine", "Lifestyle changes"],
+      "kn": ["ಅಮ್ಲೋಡಿಪಿನ್", "ಜೀವನಶೈಲಿ ಬದಲಾವಣೆ"]
+    },
+    "home_remedies": {
+      "en": ["Reduce salt", "Exercise", "Meditation"],
+      "kn": ["ಉಪ್ಪು ಕಡಿಮೆ ಮಾಡಿ", "ವ್ಯಾಯಾಮ", "ಧ್ಯಾನ"]
+    }
+  },
+  {
+    "disease": "Diabetes",
+    "symptoms": {
+      "en": ["frequent urination", "thirst", "fatigue"],
+      "kn": ["ಪುನಃ ಪುನಃ ಮೂತ್ರವಿಸರ್ಜನೆ", "ಬಾಯಾರಿಕೆ", "ದಣಿವು"]
+    },
+    "prescription": {
+      "en": ["Metformin", "Insulin if needed"],
+      "kn": ["ಮೆಟ್ಫಾರ್ಮಿನ್", "ಅವಶ್ಯಕತೆ ಇದ್ದರೆ ಇನ್ಸುಲಿನ್"]
+    },
+    "home_remedies": {
+      "en": ["Fenugreek water", "Exercise", "Low sugar diet"],
+      "kn": ["ಮೆಂತ್ಯ ನೀರು", "ವ್ಯಾಯಾಮ", "ಕಡಿಮೆ ಸಕ್ಕರೆ ಆಹಾರ"]
+    }
+  },
+  {
+    "disease": "Asthma",
+    "symptoms": {
+      "en": ["wheezing", "shortness of breath", "chest tightness"],
+      "kn": ["ಶಬ್ದದ ಉಸಿರಾಟ", "ಉಸಿರಾಟದ ತೊಂದರೆ", "ಛಾತಿಯ ಒತ್ತಡ"]
+    },
+    "prescription": {
+      "en": ["Inhaler", "Montelukast"],
+      "kn": ["ಇನ್ಹೇಲರ್", "ಮಾಂಟೆಲುಕಾಸ್ಟ್"]
+    },
+    "home_remedies": {
+      "en": ["Steam inhalation", "Avoid triggers", "Yoga"],
+      "kn": ["ಬಾಷ್ಪ ಉಸಿರಾಟ", "ಉದ್ದೀಪಕಗಳನ್ನು ತಪ್ಪಿಸಿ", "ಯೋಗ"]
+    }
+  },
+  {
+    "disease": "Sinusitis",
+    "symptoms": {
+      "en": ["facial pain", "nasal congestion", "headache"],
+      "kn": ["ಮುಖ ನೋವು", "ಮೂಗಿನ ತಡೆ", "ತಲೆನೋವು"]
+    },
+    "prescription": {
+      "en": ["Antibiotics", "Nasal spray"],
+      "kn": ["ಆಂಟಿಬಯೋಟಿಕ್", "ಮೂಗಿನ ಸ್ಪ್ರೇ"]
+    },
+    "home_remedies": {
+      "en": ["Steam", "Saline rinse", "Warm compress"],
+      "kn": ["ಬಾಷ್ಪ", "ಉಪ್ಪು ನೀರಿನ ತೊಳಕು", "ಬೆಚ್ಚಗಿನ ಹತ್ತಿ"]
+    }
+  },
+  {
+    "disease": "Skin Allergy",
+    "symptoms": {
+      "en": ["itching", "redness", "rash"],
+      "kn": ["ಹೊರಚು", "ಕೆಂಪು", "ಚರ್ಮದ ಉರಿ"]
+    },
+    "prescription": {
+      "en": ["Antihistamines", "Topical creams"],
+      "kn": ["ಆಂಟಿಹಿಸ್ಟಮಿನ್", "ಚರ್ಮದ ಮೇಲೆ ಹಚ್ಚುವ ಕ್ರೀಮ್"]
+    },
+    "home_remedies": {
+      "en": ["Aloe vera gel", "Cool compress"],
+      "kn": ["ಅಲೋವೆರಾ ಜೆಲ್", "ತಂಪು ಹತ್ತಿ"]
+    }
+  },
+  {
+    "disease": "Menstrual Cramps",
+    "symptoms": {
+      "en": ["lower abdominal pain", "back pain", "fatigue"],
+      "kn": ["ಕೆಳಹೊಟ್ಟೆ ನೋವು", "ಹಿಂಬದಿಯ ನೋವು", "ದಣಿವು"]
+    },
+    "prescription": {
+      "en": ["Ibuprofen", "Mefenamic acid"],
+      "kn": ["ಐಬುಪ್ರೊಫೆನ್", "ಮೆಫೆನಾಮಿಕ್ ಆಸಿಡ್"]
+    },
+    "home_remedies": {
+      "en": ["Warm compress", "Ginger tea", "Light exercise"],
+      "kn": ["ಬೆಚ್ಚಗಿನ ಹತ್ತಿ", "ಶುಂಠಿ ಚಹಾ", "ಸೌಮ್ಯ ವ್ಯಾಯಾಮ"]
+    }
+  },
+  {
+    "disease": "Toothache",
+    "symptoms": {
+      "en": ["sharp pain", "swelling", "sensitivity"],
+      "kn": ["ತೀವ್ರ ನೋವು", "ಉಬ್ಬು", "ಸಂವೇದನೆ"]
+    },
+    "prescription": {
+      "en": ["Painkillers", "Antibiotics if infected"],
+      "kn": ["ನೋವು ನಿವಾರಕಗಳು", "ಸಂಕ್ರಾಮಕವಾಗಿದ್ದರೆ ಆಂಟಿಬಯೋಟಿಕ್"]
+    },
+    "home_remedies": {
+      "en": ["Clove oil", "Salt water rinse"],
+      "kn": ["ಲವಂಗ ಎಣ್ಣೆ", "ಉಪ್ಪು ನೀರಿನ ತೊಳಕು"]
+    }
+  },
+  {
+    "disease": "Indigestion",
+    "symptoms": {
+      "en": ["bloating", "gas", "stomach discomfort"],
+      "kn": ["ಹೊಟ್ಟೆ ಉಬ್ಬು", "ಅಗ್ನಿ", "ಅಸಹನೆ"]
+    },
+    "prescription": {
+      "en": ["Antacids", "Digestive enzymes"],
+      "kn": ["ಆಂಟಾಸಿಡ್", "ಜೀರ್ಣಕ ಎಂಜೈಮ್"]
+    },
+    "home_remedies": {
+      "en": ["Jeera water", "Ginger", "Walk after meals"],
+      "kn": ["ಜೀರಿಗೆ ನೀರು", "ಶುಂಠಿ", "ಊಟದ ನಂತರ ನಡೆಯುವುದು"]
+    }
+  },
+  {
+    "disease": "Constipation",
+    "symptoms": {
+      "en": ["hard stools", "infrequent bowel movement", "bloating"],
+      "kn": ["ಕಠಿಣ ಮಲ", "ಅನುಪಸ್ಥಿತ ಮಲವಿಸರ್ಜನೆ", "ಹೊಟ್ಟೆ ಉಬ್ಬು"]
+    },
+    "prescription": {
+      "en": ["Laxatives", "Fiber supplements"],
+      "kn": ["ಲ್ಯಾಕ್ಸೇಟಿವ್", "ಫೈಬರ್ ಪೂರಕಗಳು"]
+    },
+    "home_remedies": {
+      "en": ["Warm water", "Papaya", "Isabgol"],
+      "kn": ["ಬೆಚ್ಚಗಿನ ನೀರು", "ಪಪ್ಪಾಯಿ", "ಇಸಬ್ಗೋಲ್"]
+    }
+  },
+  {
+    "disease": "Acidity",
+    "symptoms": {
+      "en": ["burning sensation", "chest discomfort", "sour burps"],
+      "kn": ["ಬಿಸಿಲು ಅನುಭವ", "ಛಾತಿಯ ಅಸಹನೆ", "ಹುಳಿಯ ಉಬ್ಬು"]
+    },
+    "prescription": {
+      "en": ["Pantoprazole", "Ranitidine"],
+      "kn": ["ಪ್ಯಾಂಟೋಪ್ರಾಜೋಲ್", "ರಾನಿಟಿಡಿನ್"]
+    },
+    "home_remedies": {
+      "en": ["Cold milk", "Tulsi leaves", "Avoid spicy food"],
+      "kn": ["ತಂಪು ಹಾಲು", "ತುಳಸಿ ಎಲೆಗಳು", "ಮಸಾಲೆ ಆಹಾರ ತಪ್ಪಿಸಿ"]
+    }
+  },
+  {
+    "disease": "Joint Pain",
+    "symptoms": {
+      "en": ["pain in joints", "stiffness", "swelling"],
+      "kn": ["ಸಂಧಿಗಳ ನೋವು", "ಕಠಿಣತೆ", "ಉಬ್ಬು"]
+    },
+    "prescription": {
+      "en": ["Painkillers", "Calcium supplements"],
+      "kn": ["ನೋವು ನಿವಾರಕಗಳು", "ಕ್ಯಾಲ್ಸಿಯಂ ಪೂರಕಗಳು"]
+    },
+    "home_remedies": {
+      "en": ["Hot compress", "Turmeric milk", "Gentle movement"],
+      "kn": ["ಹಾಟ್ ಕಂಪ್ರೆಸ್", "ಹಲದಿ ಹಾಲು", "ಸೌಮ್ಯ ಚಲನೆ"]
+    }
+  },
+  {
+    "disease": "Back Pain",
+    "symptoms": {
+      "en": ["lower back ache", "stiffness", "difficulty bending"],
+      "kn": ["ಕೆಳಬದಿಯ ನೋವು", "ಕಠಿಣತೆ", "ಬಾಗಲು ಕಷ್ಟ"]
+    },
+    "prescription": {
+      "en": ["Painkillers", "Physiotherapy"],
+      "kn": ["ನೋವು ನಿವಾರಕಗಳು", "ಭೌತಿಕ ಚಿಕಿತ್ಸೆ"]
+    },
+    "home_remedies": {
+      "en": ["Stretching", "Warm compress", "Posture correction"],
+      "kn": ["ಸ್ಟ್ರೆಚಿಂಗ್", "ಬೆಚ್ಚಗಿನ ಹತ್ತಿ", "ಸ್ಥಿತಿಗತಿಯ ಸರಿಪಡಿಕೆ"]
+    }
+  },
+  {
+    "disease": "Eye Irritation",
+    "symptoms": {
+      "en": ["redness", "itching", "watering"],
+      "kn": ["ಕೆಂಪು", "ಹೊರಚು", "ಕಣ್ಣೀರು"]
+    },
+    "prescription": {
+      "en": ["Lubricating drops", "Antihistamines"],
+      "kn": ["ಲ್ಯುಬ್ರಿಕೇಟಿಂಗ್ ಡ್ರಾಪ್ಸ್", "ಆಂಟಿಹಿಸ್ಟಮಿನ್"]
+    },
+    "home_remedies": {
+      "en": ["Cold compress", "Rose water rinse"],
+      "kn": ["ತಂಪು ಹತ್ತಿ", "ಗುಲಾಬಿ ನೀರಿನ ತೊಳಕು"]
+    }
+  },
+  {
+    "disease": "Earache",
+    "symptoms": {
+      "en": ["pain in ear", "hearing difficulty", "swelling"],
+      "kn": ["ಕಿವಿಯ ನೋವು", "ಕೆಳದ ಕೇಳುವ ತೊಂದರೆ", "ಉಬ್ಬು"]
+    },
+    "prescription": {
+      "en": ["Painkillers", "Antibiotic drops"],
+      "kn": ["ನೋವು ನಿವಾರಕಗಳು", "ಆಂಟಿಬಯೋಟಿಕ್ ಡ್ರಾಪ್ಸ್"]
+    },
+    "home_remedies": {
+      "en": ["Warm oil drops", "Garlic oil", "Avoid loud sounds"],
+      "kn": ["ಬೆಚ್ಚಗಿನ ಎಣ್ಣೆ", "ಬೆಳ್ಳುಳ್ಳಿ ಎಣ್ಣೆ", "ಜೋರಾದ ಶಬ್ದ ತಪ್ಪಿಸಿ"]
+    }
+  },
+  {
+    "disease": "Stress",
+    "symptoms": {
+      "en": ["irritability", "sleep issues", "fatigue"],
+      "kn": ["ಕೋಪ", "ನಿದ್ರೆ ತೊಂದರೆ", "ದಣಿವು"]
+    },
+    "prescription": {
+      "en": ["Counseling", "Relaxation techniques"],
+      "kn": ["ಸಲಹೆ", "ಆರಾಮದ ತಂತ್ರಗಳು"]
+    },
+    "home_remedies": {
+      "en": ["Meditation", "Walking", "Music therapy"],
+      "kn": ["ಧ್ಯಾನ", "ನಡೆಯುವುದು", "ಸಂಗೀತ ಚಿಕಿತ್ಸೆ"]
+    }
+  },
+  {
+    "disease": "Anxiety",
+    "symptoms": {
+      "en": ["nervousness", "rapid heartbeat", "sweating"],
+      "kn": ["ಆತಂಕ", "ವೇಗದ ಹೃದಯ ಬಡಿತ", "ಬಿಸಿನೀರು"]
+    },
+    "prescription": {
+      "en": ["Anti-anxiety meds", "Therapy"],
+      "kn": ["ಆತಂಕ ನಿವಾರಕ ಔಷಧಿ", "ಚಿಕಿತ್ಸೆ"]
+    },
+    "home_remedies": {
+      "en": ["Deep breathing", "Chamomile tea", "Yoga"],
+      "kn": ["ಆಳವಾದ ಉಸಿರಾಟ", "ಚಾಮೋಮೈಲ್ ಚಹಾ", "ಯೋಗ"]
+    }
+  },
+
+  {
+    "disease": "Insomnia",
+    "symptoms": {
+      "en": ["difficulty sleeping", "restlessness", "daytime fatigue"],
+      "kn": ["ನಿದ್ರೆ ತೊಂದರೆ", "ಅಶಾಂತಿ", "ದಿನದ ದಣಿವು"]
+    },
+    "prescription": {
+      "en": ["Melatonin", "Sleep hygiene practices"],
+      "kn": ["ಮೆಲಟೋನಿನ್", "ನಿದ್ರೆ ಶಿಸ್ತಿನ ಅಭ್ಯಾಸಗಳು"]
+    },
+    "home_remedies": {
+      "en": ["Chamomile tea", "Avoid screens before bed", "Meditation"],
+      "kn": ["ಚಾಮೋಮೈಲ್ ಚಹಾ", "ಮಲಗುವ ಮೊದಲು ಪರದೆಗಳನ್ನು ತಪ್ಪಿಸಿ", "ಧ್ಯಾನ"]
+    }
+  },
+  {
+    "disease": "Dandruff",
+    "symptoms": {
+      "en": ["flaky scalp", "itching", "dryness"],
+      "kn": ["ತಲೆಚರ್ಮದ ಉರಿ", "ಹೊರಚು", "ಒಣತನ"]
+    },
+    "prescription": {
+      "en": ["Anti-dandruff shampoo", "Ketoconazole lotion"],
+      "kn": ["ಡ್ಯಾಂಡ್ರಫ್ ಶಾಂಪೂ", "ಕೆಟೋಕೋನಾಜೋಲ್ ಲೋಶನ್"]
+    },
+    "home_remedies": {
+      "en": ["Lemon juice", "Coconut oil massage"],
+      "kn": ["ನಿಂಬೆ ರಸ", "ತೆಂಗಿನ ಎಣ್ಣೆ ಮಸಾಜ್"]
+    }
+  },
+  {
+    "disease": "Eczema",
+    "symptoms": {
+      "en": ["dry skin", "itching", "red patches"],
+      "kn": ["ಒಣ ಚರ್ಮ", "ಹೊರಚು", "ಕೆಂಪು ತೊಡೆಯು"]
+    },
+    "prescription": {
+      "en": ["Moisturizers", "Steroid creams"],
+      "kn": ["ಆದ್ರತಾಪಕಗಳು", "ಸ್ಟೆರಾಯ್ಡ್ ಕ್ರೀಮ್"]
+    },
+    "home_remedies": {
+      "en": ["Oatmeal bath", "Coconut oil", "Avoid irritants"],
+      "kn": ["ಓಟ್ಸ್ ಸ್ನಾನ", "ತೆಂಗಿನ ಎಣ್ಣೆ", "ಉದ್ದೀಪಕಗಳನ್ನು ತಪ್ಪಿಸಿ"]
+    }
+  },
+  {
+    "disease": "Sore Muscles",
+    "symptoms": {
+      "en": ["muscle pain", "stiffness", "tenderness"],
+      "kn": ["ಸಂಡಿ ನೋವು", "ಕಠಿಣತೆ", "ಸ್ಪರ್ಶಕ್ಕೆ ನೋವು"]
+    },
+    "prescription": {
+      "en": ["Pain relievers", "Muscle relaxants"],
+      "kn": ["ನೋವು ನಿವಾರಕಗಳು", "ಸಂಡಿ ಶಿಥಿಲಗೊಳಿಸುವ ಔಷಧಿ"]
+    },
+    "home_remedies": {
+      "en": ["Warm bath", "Stretching", "Turmeric milk"],
+      "kn": ["ಬೆಚ್ಚಗಿನ ಸ್ನಾನ", "ಸ್ಟ್ರೆಚಿಂಗ್", "ಹಲದಿ ಹಾಲು"]
+    }
+  },
+  {
+    "disease": "Athlete’s Foot",
+    "symptoms": {
+      "en": ["itchy feet", "peeling skin", "burning sensation"],
+      "kn": ["ಪಾದದ ಹೊರಚು", "ಚರ್ಮ ಉದುರುವಿಕೆ", "ಬಿಸಿಲು ಅನುಭವ"]
+    },
+    "prescription": {
+      "en": ["Antifungal cream", "Foot powder"],
+      "kn": ["ಆಂಟಿಫಂಗಲ್ ಕ್ರೀಮ್", "ಪಾದ ಪುಡಿ"]
+    },
+    "home_remedies": {
+      "en": ["Neem water soak", "Keep feet dry", "Wear cotton socks"],
+      "kn": ["ನೀಂ ನೀರಿನಲ್ಲಿ ನೆನೆಸುವುದು", "ಪಾದವನ್ನು ಒಣವಾಗಿಡಿ", "ಹತ್ತಿ ಸಾಕ್ಸ್ ಧರಿಸಿ"]
+    }
+  },
+  {
+    "disease": "Ringworm",
+    "symptoms": {
+      "en": ["circular rash", "itching", "scaly skin"],
+      "kn": ["ವೃತ್ತಾಕಾರದ ಉರಿ", "ಹೊರಚು", "ಚರ್ಮದ ಉದುರುವಿಕೆ"]
+    },
+    "prescription": {
+      "en": ["Antifungal ointment", "Clotrimazole"],
+      "kn": ["ಆಂಟಿಫಂಗಲ್ ಅಂಟು", "ಕ್ಲೋಟ್ರಿಮಾಜೋಲ್"]
+    },
+    "home_remedies": {
+      "en": ["Garlic paste", "Turmeric", "Neem oil"],
+      "kn": ["ಬೆಳ್ಳುಳ್ಳಿ ಪೇಸ್ಟ್", "ಹಲದಿ", "ನೀಂ ಎಣ್ಣೆ"]
+    }
+  },
+  {
+    "disease": "Mouth Ulcers",
+    "symptoms": {
+      "en": ["painful sores", "burning", "difficulty eating"],
+      "kn": ["ನೋವಿನ ಗಾಯಗಳು", "ಬಿಸಿಲು", "ತಿನ್ನಲು ತೊಂದರೆ"]
+    },
+    "prescription": {
+      "en": ["Mouth gel", "Vitamin B supplements"],
+      "kn": ["ಮೌತ್ ಜೆಲ್", "ವಿಟಮಿನ್ B ಪೂರಕಗಳು"]
+    },
+    "home_remedies": {
+      "en": ["Honey", "Coconut oil", "Avoid spicy food"],
+      "kn": ["ಜೇನು", "ತೆಂಗಿನ ಎಣ್ಣೆ", "ಮಸಾಲೆ ಆಹಾರ ತಪ್ಪಿಸಿ"]
+    }
+  },
+  {
+    "disease": "Hemorrhoids",
+    "symptoms": {
+      "en": ["rectal pain", "bleeding", "itching"],
+      "kn": ["ಗುದನೋವು", "ರಕ್ತಸ್ರಾವ", "ಹೊರಚು"]
+    },
+    "prescription": {
+      "en": ["Stool softeners", "Topical creams"],
+      "kn": ["ಮಲ ಶಿಥಿಲಗೊಳಿಸುವ ಔಷಧಿ", "ಚರ್ಮದ ಮೇಲೆ ಹಚ್ಚುವ ಕ್ರೀಮ್"]
+    },
+    "home_remedies": {
+      "en": ["Sitz bath", "High fiber diet", "Aloe vera"],
+      "kn": ["ಸಿಟ್ಜ್ ಸ್ನಾನ", "ಹೆಚ್ಚು ಫೈಬರ್ ಆಹಾರ", "ಅಲೋವೆರಾ"]
+    }
+  },
+  {
+    "disease": "Chest Congestion",
+    "symptoms": {
+      "en": ["cough", "mucus", "difficulty breathing"],
+      "kn": ["ಉಸಿರಾಟದ ತೊಂದರೆ", "ಕಫ", "ಉಸಿರಾಟದ ಅಸಹನೆ"]
+    },
+    "prescription": {
+      "en": ["Expectorants", "Steam inhalation"],
+      "kn": ["ಎಕ್ಸ್‌ಪೆಕ್ಟೋರಂಟ್", "ಬಾಷ್ಪ ಉಸಿರಾಟ"]
+    },
+    "home_remedies": {
+      "en": ["Tulsi tea", "Honey", "Warm fluids"],
+      "kn": ["ತುಳಸಿ ಚಹಾ", "ಜೇನು", "ಬೆಚ್ಚಗಿನ ದ್ರವಗಳು"]
+    }
+  }
+]
+

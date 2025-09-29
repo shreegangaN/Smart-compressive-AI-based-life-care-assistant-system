@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. pratiksha adki",
+    "specialty": "General Medicine",
+    "location": "GIIMS, kalaburagi",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "phone": "+9100000000"
+  },
+  {
+    "id": 2,
+    "name": "Dr sheethal ",
+    "specialty": "Cardiology",
+    "location": "MRMC, kalaburagi",
+    "lat": 12.985,
+    "lon": 77.605,
+    "phone": "+91-00000000"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Priya",
+    "specialty": "Neurology",
+    "location": "Health Plus Centre, kalaburagi",
+    "lat": 12.965,
+    "lon": 77.61,
+    "phone": "+91-90000-00003"
+  }
+]

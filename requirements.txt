@@ -1,0 +1,64 @@
+# --- Core web ---
+Flask==3.0.3
+flask-cors==4.0.0
+python-dotenv==1.0.1
+structlog==24.1.0
+
+# --- Auth & Security ---
+PyJWT==2.9.0
+bcrypt==4.1.3
+
+# --- Validation (pick one or both) ---
+pydantic==2.8.2
+marshmallow==3.21.3
+
+# --- Storage (SQLite default) ---
+SQLAlchemy==2.0.35
+
+# --- Optional: MongoDB Atlas (enable only if DB_BACKEND=mongo) ---
+pymongo==4.8.0
+dnspython==2.6.1
+
+# --- ML / NLP ---
+scikit-learn==1.4.2
+joblib==1.4.2
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+
+# --- Speech (choose one or both) ---
+faster-whisper==1.0.3
+vosk==0.3.45
+ffmpeg-python==0.2.0
+
+# --- Translation ---
+googletrans==4.0.0rc1
+requests==2.32.3
+
+# --- Emotion detection (DeepFace stack) ---
+deepface==0.0.92
+opencv-python==4.10.0.84
+mtcnn==0.1.1
+# Alt: simple FER (optional)
+fer==22.4.0
+
+# --- PDFs ---
+reportlab==4.2.2
+fpdf2==2.7.9
+
+# --- Scheduling ---
+APScheduler==3.10.4
+python-dateutil==2.9.0.post0
+
+# --- API Docs ---
+flasgger==0.9.7.1
+PyYAML==6.0.2
+
+# --- Testing ---
+pytest==8.3.2
+pytest-cov==5.0.0
+requests-mock==1.12.1
+
+# --- ASGI (optional dev runner) ---
+uvicorn==0.30.6
+gunicorn==22.0.0
